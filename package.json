@@ -1,0 +1,13 @@
+{
+  "name": "game-candy-king",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Candy Crown: a holiday candy-sweeping incremental game in one self-contained HTML file, made for Google Sites.",
+  "type": "module",
+  "scripts": {
+    "balance": "node tools/bot-test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}
